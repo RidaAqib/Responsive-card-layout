@@ -52,13 +52,13 @@
     border-radius: 8px;
     margin: 10px 0px;
 }
-.container-item :hover{
+.container-item:hover{
     background:blue;
 }
-.container-item :hover h3,.container-item :hover p{
+.container-item:hover h3,.container-item:hover p{
     color: white;
 }
-.container-item :hover button{
+.container-item:hover button{
     color: blue;
     background: white;
 }
